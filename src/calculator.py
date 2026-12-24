@@ -7,3 +7,8 @@ def subtract(a: int, b: int):
     return a - b
 
 print("Subtract: ", subtract(10, 5))
+
+def multiply(a: int, b: int):
+    return a * b
+
+print("Multiply: ", multiply(10, 5))
